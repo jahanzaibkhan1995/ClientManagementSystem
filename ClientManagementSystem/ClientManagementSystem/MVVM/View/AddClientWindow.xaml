@@ -1,0 +1,49 @@
+﻿<Window x:Class="ClientManagementSystem.MVVM.View.AddClientWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local1="clr-namespace:ClientManagementSystem.MVVM.View_Model"
+        xmlns:local="clr-namespace:ClientManagementSystem.MVVM.View"
+        mc:Ignorable="d"
+        Title="AddClientWindow" Height="410" Width="800">
+    <Window.DataContext>
+        <local1:AddClientViewModel/>
+    </Window.DataContext>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="15*"/>
+            <RowDefinition Height="10*"/>
+            <RowDefinition Height="10*"/>
+            <RowDefinition Height="10*"/>
+            <RowDefinition Height="50*"/>
+            <RowDefinition Height="10*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <TextBlock Grid.Row="0" Grid.ColumnSpan="4" Text="Add New Client" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Name}" Margin="10"/>
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Name" FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <TextBox Grid.Row="1" Grid.Column="3" Text="{Binding FatherName}" Margin="10"/>
+        <TextBlock Grid.Row="1" Grid.Column="2" Text="Father Name" FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Address}" Grid.ColumnSpan="3" Margin="10"/>
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Address" FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <ComboBox Grid.Row="3" Grid.Column="3" Margin="10">
+            <ComboBoxItem Content="Male"/>
+            <ComboBoxItem Content="Female"/>
+        </ComboBox>
+        <TextBlock Grid.Row="3" Grid.Column="2" Text="Gender" FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <TextBox Text="{Binding Mobile}" Grid.Row="3" Grid.Column="1" Margin="10"/>
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Mobile " FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <Calendar Grid.Row="4" Grid.Column="1" Margin="10"/>
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Data of Birthday" FontSize="15" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+        <TextBox Text="{Binding Age}" Grid.Row="4" Grid.Column="3" Margin="10"/>
+        <TextBlock Grid.Row="4" Grid.Column="2" Text="Age" FontSize="15" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+        <Button Content="Add Clients" Command="{Binding SaveCommand}"  Grid.Row="5" Grid.Column="2" Width="150" Height="20" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+        <Button Grid.Row="5" Grid.Column="3" Content="Cancel" Command="{Binding CloseWindowCommand}" Width="150" Height="20" HorizontalAlignment="Center" Margin="0,5,0,10"/>
+    </Grid>
+</Window>

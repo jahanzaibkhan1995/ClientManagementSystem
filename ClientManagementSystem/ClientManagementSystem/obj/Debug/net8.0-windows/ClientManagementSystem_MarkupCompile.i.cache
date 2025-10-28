@@ -1,0 +1,20 @@
+﻿ClientManagementSystem
+1.0.0.0
+
+winexe
+C#
+.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\
+ClientManagementSystem
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\App.xaml
+3125483958
+
+14-1018518829
+2312016012796
+MVVM\View\AddClientWindow.xaml;MVVM\View\BaseWindow.xaml;MVVM\View\ViewClient.xaml;
+
+False
+

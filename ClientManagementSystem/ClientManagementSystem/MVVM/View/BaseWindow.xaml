@@ -1,0 +1,49 @@
+﻿<Window x:Class="ClientManagementSystem.MVVM.View.BaseWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientManagementSystem.MVVM.View"
+        xmlns:local1="clr-namespace:ClientManagementSystem.MVVM.View_Model"
+        mc:Ignorable="d"
+        Title="Client Management System" Height="450" Width="800">
+    <Window.DataContext>
+        <local1:BaseViewModel/>
+    </Window.DataContext>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Menu Grid.Row="0">
+            <MenuItem Header="_File">
+                <MenuItem Header="_Exit" />
+            </MenuItem>
+            <MenuItem Header="_Help">
+                <MenuItem Header="_About" />
+            </MenuItem>
+        </Menu>
+        <StackPanel Grid.Row="1" Margin="10">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                   
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Text="Client Management System" HorizontalAlignment="Center" Grid.Row="0" Grid.ColumnSpan="3" FontSize="24" Margin="0,0,0,20"/>
+                <Button Content="Add New Client" Command="{Binding OpenAddClientWindowCommand}" Grid.Row="1" Grid.Column="0" Width="90" Height="80" Margin="0,0,0,10" Padding="0 40 0 0"/>
+                <Image Source="D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\MVVM\Images\add-user.png"
+                Width="40" Height="40" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="0"
+                Margin="0,0,0,10"/>
+                <Button Content="View Clients" Command="{Binding OpenViewClientWindowCommand}" Width="90" Height="80" Grid.Row="1" Grid.Column="1" Padding="0 45 0 0"/>
+                <Image Source="D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\MVVM\Images\criminal-record.png"
+                Width="40" Height="40" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" 
+                Margin="0,0,0,10"/>
+            </Grid>
+             </StackPanel>
+    </Grid>
+</Window>

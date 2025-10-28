@@ -1,0 +1,214 @@
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.AssemblyReference.cache
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.g.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.g.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.g.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\App.g.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.cache
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.lref
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.exe
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.deps.json
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.runtimeconfig.json
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.pdb
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.baml
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.baml
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.baml
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.g.resources
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfoInputs.cache
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfo.cs
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.CoreCompileInputs.cache
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientMa.15EFA4F1.Up2Date
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\refint\ClientManagementSystem.dll
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.pdb
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.genruntimeconfig.cache
+D:\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ref\ClientManagementSystem.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.exe
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.deps.json
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.runtimeconfig.json
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.pdb
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.ClientModel.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Json.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.AssemblyReference.cache
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.g.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.g.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.g.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\App.g.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.cache
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.lref
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.baml
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.baml
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.baml
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.g.resources
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfoInputs.cache
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfo.cs
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.CoreCompileInputs.cache
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientMa.15EFA4F1.Up2Date
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\refint\ClientManagementSystem.dll
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.pdb
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.genruntimeconfig.cache
+E:\Technical Stuff\Programming\c sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ref\ClientManagementSystem.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.exe
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.deps.json
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.runtimeconfig.json
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\ClientManagementSystem.pdb
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.ClientModel.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.Text.Json.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.AssemblyReference.cache
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.g.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.g.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.g.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\App.g.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.cache
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem_MarkupCompile.lref
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\AddClientWindow.baml
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\BaseWindow.baml
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\MVVM\View\ViewClient.baml
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.g.resources
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfoInputs.cache
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.AssemblyInfo.cs
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.csproj.CoreCompileInputs.cache
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientMa.15EFA4F1.Up2Date
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\refint\ClientManagementSystem.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.pdb
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ClientManagementSystem.genruntimeconfig.cache
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\obj\Debug\net8.0-windows\ref\ClientManagementSystem.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+E:\Technical_Stuff\Programming\C sharp\Client Management system\ClientManagementSystem\ClientManagementSystem\bin\Debug\net8.0-windows\Microsoft.Office.Interop.Excel.dll
